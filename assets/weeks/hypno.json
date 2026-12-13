@@ -1,0 +1,32 @@
+{
+	"songs": [
+		[
+			"safety-lullaby",
+			"hypno",
+			[
+				184,
+				147,
+				60
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"hideFreeplay": false,
+	"weekBackground": "safety",
+	"difficulties": "hard, baby",
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"storyName": "Hypno's lullaby",
+	"weekName": "Custom Week",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"hideStoryMode": false,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

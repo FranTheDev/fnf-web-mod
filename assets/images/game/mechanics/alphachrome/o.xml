@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="o.png">
+<SubTexture name="o noPress0000" x="0" y="0" width="126" height="124" frameX="0" frameY="-248" frameWidth="882" frameHeight="496" />
+<SubTexture name="o Press0000" x="126" y="0" width="126" height="115" frameX="0" frameY="-257" frameWidth="882" frameHeight="496" />
+</TextureAtlas>

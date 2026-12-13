@@ -1,0 +1,3 @@
+value1: Name Video Sprite
+
+value2: X Position,Y Position,X Scale, Y Scale,Camera,Sprite true or false

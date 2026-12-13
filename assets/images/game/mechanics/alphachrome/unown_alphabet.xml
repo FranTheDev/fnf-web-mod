@@ -1,0 +1,455 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="unown_alphabet.png">
+<SubTexture name="nada0000" x="850" y="760" width="70" height="70" frameX="0" frameY="0" frameWidth="70" frameHeight="70" />
+<SubTexture name="UnownNone0000" x="441" y="768" width="61" height="63" frameX="-2" frameY="-2" frameWidth="68" frameHeight="70" />
+<SubTexture name="UnownNone0001" x="441" y="768" width="61" height="63" frameX="-2" frameY="-2" frameWidth="68" frameHeight="70" />
+<SubTexture name="UnownNone0002" x="441" y="768" width="61" height="63" frameX="-2" frameY="-2" frameWidth="68" frameHeight="70" />
+<SubTexture name="UnownNone0003" x="502" y="768" width="61" height="63" frameX="-2" frameY="-2" frameWidth="68" frameHeight="70" />
+<SubTexture name="UnownNone0004" x="502" y="768" width="61" height="63" frameX="-2" frameY="-2" frameWidth="68" frameHeight="70" />
+<SubTexture name="UnownNone0005" x="502" y="768" width="61" height="63" frameX="-2" frameY="-2" frameWidth="68" frameHeight="70" />
+<SubTexture name="UnownNone0006" x="563" y="768" width="61" height="63" frameX="-2" frameY="-2" frameWidth="68" frameHeight="70" />
+<SubTexture name="UnownNone0007" x="563" y="768" width="61" height="63" frameX="-2" frameY="-2" frameWidth="68" frameHeight="70" />
+<SubTexture name="UnownNone0008" x="563" y="768" width="61" height="63" frameX="-2" frameY="-2" frameWidth="68" frameHeight="70" />
+<SubTexture name="UnownA Act0000" x="746" y="768" width="61" height="62" frameX="-2" frameY="-7" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownA Act0001" x="441" y="258" width="61" height="85" frameX="-2" frameY="-1" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownA Act0002" x="441" y="258" width="61" height="85" frameX="-2" frameY="-1" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownA Act0003" x="414" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownA Act0004" x="414" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownA Act0005" x="414" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownA Act0006" x="566" y="0" width="61" height="80" frameX="-2" frameY="-1" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownA Act0007" x="566" y="0" width="61" height="80" frameX="-2" frameY="-1" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownA0000" x="475" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="80" />
+<SubTexture name="UnownA0001" x="475" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="80" />
+<SubTexture name="UnownA0002" x="475" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="80" />
+<SubTexture name="UnownA0003" x="475" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="80" />
+<SubTexture name="UnownA0004" x="475" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="80" />
+<SubTexture name="UnownA0005" x="475" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="80" />
+<SubTexture name="UnownA0006" x="475" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="80" />
+<SubTexture name="UnownA0007" x="475" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="80" />
+<SubTexture name="UnownA0008" x="475" y="534" width="61" height="79" frameX="-2" frameY="0" frameWidth="69" frameHeight="80" />
+<SubTexture name="UnownB Act0000" x="254" y="452" width="61" height="81" frameX="-2" frameY="-5" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB Act0001" x="0" y="0" width="61" height="96" frameX="-2" frameY="-6" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB Act0002" x="0" y="0" width="61" height="96" frameX="-2" frameY="-6" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB Act0003" x="121" y="0" width="61" height="94" frameX="-2" frameY="-3" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB Act0004" x="121" y="0" width="61" height="94" frameX="-2" frameY="-3" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB Act0005" x="121" y="0" width="61" height="94" frameX="-2" frameY="-3" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB Act0006" x="182" y="0" width="61" height="94" frameX="-2" frameY="-4" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB Act0007" x="182" y="0" width="61" height="94" frameX="-2" frameY="-4" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB0000" x="121" y="0" width="61" height="94" frameX="-2" frameY="-3" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB0001" x="121" y="0" width="61" height="94" frameX="-2" frameY="-3" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB0002" x="121" y="0" width="61" height="94" frameX="-2" frameY="-3" frameWidth="69" frameHeight="103" />
+<SubTexture name="UnownB0003" x="0" y="96" width="61" height="93" frameX="-2" frameY="-3" frameWidth="69" frameHeight="97" />
+<SubTexture name="UnownB0004" x="0" y="96" width="61" height="93" frameX="-2" frameY="-3" frameWidth="69" frameHeight="97" />
+<SubTexture name="UnownB0005" x="0" y="96" width="61" height="93" frameX="-2" frameY="-3" frameWidth="69" frameHeight="97" />
+<SubTexture name="UnownB0006" x="61" y="96" width="61" height="93" frameX="-2" frameY="-3" frameWidth="69" frameHeight="97" />
+<SubTexture name="UnownB0007" x="61" y="96" width="61" height="93" frameX="-2" frameY="-3" frameWidth="69" frameHeight="97" />
+<SubTexture name="UnownB0008" x="61" y="96" width="61" height="93" frameX="-2" frameY="-3" frameWidth="69" frameHeight="97" />
+<SubTexture name="UnownC Act0000" x="627" y="549" width="61" height="64" frameX="-3" frameY="-6" frameWidth="70" frameHeight="83" />
+<SubTexture name="UnownC Act0001" x="536" y="534" width="69" height="79" frameX="0" frameY="-3" frameWidth="70" frameHeight="83" />
+<SubTexture name="UnownC Act0002" x="536" y="534" width="69" height="79" frameX="0" frameY="-3" frameWidth="70" frameHeight="83" />
+<SubTexture name="UnownC Act0003" x="627" y="237" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="83" />
+<SubTexture name="UnownC Act0004" x="627" y="237" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="83" />
+<SubTexture name="UnownC Act0005" x="627" y="237" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="83" />
+<SubTexture name="UnownC Act0006" x="627" y="315" width="68" height="78" frameX="0" frameY="-1" frameWidth="70" frameHeight="83" />
+<SubTexture name="UnownC Act0007" x="627" y="315" width="68" height="78" frameX="0" frameY="-1" frameWidth="70" frameHeight="83" />
+<SubTexture name="UnownC0000" x="627" y="393" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="79" />
+<SubTexture name="UnownC0001" x="627" y="393" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="79" />
+<SubTexture name="UnownC0002" x="627" y="393" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="79" />
+<SubTexture name="UnownC0003" x="627" y="393" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="79" />
+<SubTexture name="UnownC0004" x="627" y="393" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="79" />
+<SubTexture name="UnownC0005" x="627" y="393" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="79" />
+<SubTexture name="UnownC0006" x="627" y="393" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="79" />
+<SubTexture name="UnownC0007" x="627" y="393" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="79" />
+<SubTexture name="UnownC0008" x="627" y="393" width="68" height="78" frameX="0" frameY="0" frameWidth="70" frameHeight="79" />
+<SubTexture name="UnownD Act0000" x="199" y="768" width="61" height="63" frameX="-2" frameY="-7" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD Act0001" x="0" y="452" width="71" height="82" frameX="-2" frameY="-2" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD Act0002" x="0" y="452" width="71" height="82" frameX="-2" frameY="-2" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD Act0003" x="0" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD Act0004" x="0" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD Act0005" x="0" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD Act0006" x="70" y="534" width="70" height="80" frameX="-2" frameY="-1" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD Act0007" x="70" y="534" width="70" height="80" frameX="-2" frameY="-1" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD0000" x="0" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD0001" x="0" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD0002" x="0" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD0003" x="0" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD0004" x="0" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD0005" x="0" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD0006" x="140" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD0007" x="140" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownD0008" x="140" y="534" width="70" height="80" frameX="-2" frameY="0" frameWidth="74" frameHeight="85" />
+<SubTexture name="UnownE Act0000" x="77" y="768" width="61" height="64" frameX="-2" frameY="-7" frameWidth="71" frameHeight="78" />
+<SubTexture name="UnownE Act0001" x="318" y="692" width="70" height="73" frameX="0" frameY="-4" frameWidth="71" frameHeight="78" />
+<SubTexture name="UnownE Act0002" x="318" y="692" width="70" height="73" frameX="0" frameY="-4" frameWidth="71" frameHeight="78" />
+<SubTexture name="UnownE Act0003" x="705" y="228" width="68" height="75" frameX="-1" frameY="0" frameWidth="71" frameHeight="78" />
+<SubTexture name="UnownE Act0004" x="705" y="228" width="68" height="75" frameX="-1" frameY="0" frameWidth="71" frameHeight="78" />
+<SubTexture name="UnownE Act0005" x="705" y="228" width="68" height="75" frameX="-1" frameY="0" frameWidth="71" frameHeight="78" />
+<SubTexture name="UnownE Act0006" x="705" y="303" width="68" height="75" frameX="-1" frameY="-1" frameWidth="71" frameHeight="78" />
+<SubTexture name="UnownE Act0007" x="705" y="303" width="68" height="75" frameX="-1" frameY="-1" frameWidth="71" frameHeight="78" />
+<SubTexture name="UnownE0000" x="705" y="378" width="67" height="75" frameX="-1" frameY="0" frameWidth="69" frameHeight="76" />
+<SubTexture name="UnownE0001" x="705" y="378" width="67" height="75" frameX="-1" frameY="0" frameWidth="69" frameHeight="76" />
+<SubTexture name="UnownE0002" x="705" y="378" width="67" height="75" frameX="-1" frameY="0" frameWidth="69" frameHeight="76" />
+<SubTexture name="UnownE0003" x="705" y="378" width="67" height="75" frameX="-1" frameY="0" frameWidth="69" frameHeight="76" />
+<SubTexture name="UnownE0004" x="705" y="378" width="67" height="75" frameX="-1" frameY="0" frameWidth="69" frameHeight="76" />
+<SubTexture name="UnownE0005" x="705" y="378" width="67" height="75" frameX="-1" frameY="0" frameWidth="69" frameHeight="76" />
+<SubTexture name="UnownE0006" x="705" y="378" width="67" height="75" frameX="-1" frameY="0" frameWidth="69" frameHeight="76" />
+<SubTexture name="UnownE0007" x="705" y="378" width="67" height="75" frameX="-1" frameY="0" frameWidth="69" frameHeight="76" />
+<SubTexture name="UnownE0008" x="705" y="378" width="67" height="75" frameX="-1" frameY="0" frameWidth="69" frameHeight="76" />
+<SubTexture name="UnownF Act0000" x="783" y="429" width="64" height="69" frameX="-2" frameY="-6" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF Act0001" x="243" y="0" width="74" height="90" frameX="-2" frameY="-6" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF Act0002" x="243" y="0" width="74" height="90" frameX="-2" frameY="-6" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF Act0003" x="0" y="279" width="72" height="87" frameX="-2" frameY="-4" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF Act0004" x="0" y="279" width="72" height="87" frameX="-2" frameY="-4" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF Act0005" x="0" y="279" width="72" height="87" frameX="-2" frameY="-4" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF Act0006" x="0" y="279" width="72" height="87" frameX="-2" frameY="-4" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF Act0007" x="72" y="279" width="72" height="87" frameX="-2" frameY="-4" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF0000" x="144" y="279" width="72" height="87" frameX="-2" frameY="-3" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF0001" x="144" y="279" width="72" height="87" frameX="-2" frameY="-3" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF0002" x="144" y="279" width="72" height="87" frameX="-2" frameY="-3" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF0003" x="144" y="279" width="72" height="87" frameX="-2" frameY="-3" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF0004" x="144" y="279" width="72" height="87" frameX="-2" frameY="-3" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF0005" x="144" y="279" width="72" height="87" frameX="-2" frameY="-3" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF0006" x="216" y="279" width="72" height="87" frameX="-2" frameY="-3" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF0007" x="216" y="279" width="72" height="87" frameX="-2" frameY="-3" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownF0008" x="216" y="279" width="72" height="87" frameX="-2" frameY="-3" frameWidth="77" frameHeight="97" />
+<SubTexture name="UnownG Act0000" x="859" y="0" width="61" height="62" frameX="-2" frameY="-6" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG Act0001" x="566" y="80" width="61" height="80" frameX="-2" frameY="-2" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG Act0002" x="566" y="80" width="61" height="80" frameX="-2" frameY="-2" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG Act0003" x="566" y="160" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG Act0004" x="566" y="160" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG Act0005" x="566" y="160" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG Act0006" x="566" y="240" width="61" height="80" frameX="-2" frameY="-1" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG Act0007" x="566" y="240" width="61" height="80" frameX="-2" frameY="-1" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG0000" x="566" y="160" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG0001" x="566" y="160" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG0002" x="566" y="160" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="83" />
+<SubTexture name="UnownG0003" x="315" y="452" width="61" height="81" frameX="-2" frameY="0" frameWidth="69" frameHeight="82" />
+<SubTexture name="UnownG0004" x="315" y="452" width="61" height="81" frameX="-2" frameY="0" frameWidth="69" frameHeight="82" />
+<SubTexture name="UnownG0005" x="315" y="452" width="61" height="81" frameX="-2" frameY="0" frameWidth="69" frameHeight="82" />
+<SubTexture name="UnownG0006" x="376" y="452" width="61" height="81" frameX="-2" frameY="0" frameWidth="69" frameHeight="82" />
+<SubTexture name="UnownG0007" x="376" y="452" width="61" height="81" frameX="-2" frameY="0" frameWidth="69" frameHeight="82" />
+<SubTexture name="UnownG0008" x="376" y="452" width="61" height="81" frameX="-2" frameY="0" frameWidth="69" frameHeight="82" />
+<SubTexture name="UnownH Act0000" x="183" y="96" width="60" height="64" frameX="-11" frameY="-7" frameWidth="84" frameHeight="78" />
+<SubTexture name="UnownH Act0001" x="388" y="692" width="83" height="73" frameX="0" frameY="-3" frameWidth="84" frameHeight="78" />
+<SubTexture name="UnownH Act0002" x="388" y="692" width="83" height="73" frameX="0" frameY="-3" frameWidth="84" frameHeight="78" />
+<SubTexture name="UnownH Act0003" x="705" y="0" width="78" height="76" frameX="-2" frameY="0" frameWidth="84" frameHeight="78" />
+<SubTexture name="UnownH Act0004" x="705" y="0" width="78" height="76" frameX="-2" frameY="0" frameWidth="84" frameHeight="78" />
+<SubTexture name="UnownH Act0005" x="705" y="0" width="78" height="76" frameX="-2" frameY="0" frameWidth="84" frameHeight="78" />
+<SubTexture name="UnownH Act0006" x="311" y="614" width="79" height="77" frameX="-2" frameY="0" frameWidth="84" frameHeight="78" />
+<SubTexture name="UnownH Act0007" x="311" y="614" width="79" height="77" frameX="-2" frameY="0" frameWidth="84" frameHeight="78" />
+<SubTexture name="UnownH0000" x="0" y="692" width="79" height="76" frameX="0" frameY="0" frameWidth="80" frameHeight="77" />
+<SubTexture name="UnownH0001" x="0" y="692" width="79" height="76" frameX="0" frameY="0" frameWidth="80" frameHeight="77" />
+<SubTexture name="UnownH0002" x="0" y="692" width="79" height="76" frameX="0" frameY="0" frameWidth="80" frameHeight="77" />
+<SubTexture name="UnownH0003" x="79" y="692" width="79" height="76" frameX="0" frameY="0" frameWidth="80" frameHeight="77" />
+<SubTexture name="UnownH0004" x="79" y="692" width="79" height="76" frameX="0" frameY="0" frameWidth="80" frameHeight="77" />
+<SubTexture name="UnownH0005" x="79" y="692" width="79" height="76" frameX="0" frameY="0" frameWidth="80" frameHeight="77" />
+<SubTexture name="UnownH0006" x="158" y="692" width="79" height="76" frameX="0" frameY="0" frameWidth="80" frameHeight="77" />
+<SubTexture name="UnownH0007" x="158" y="692" width="79" height="76" frameX="0" frameY="0" frameWidth="80" frameHeight="77" />
+<SubTexture name="UnownH0008" x="158" y="692" width="79" height="76" frameX="0" frameY="0" frameWidth="80" frameHeight="77" />
+<SubTexture name="UnownI Act0000" x="859" y="62" width="61" height="62" frameX="-2" frameY="-11" frameWidth="69" frameHeight="84" />
+<SubTexture name="UnownI Act0001" x="502" y="252" width="61" height="83" frameX="-2" frameY="0" frameWidth="69" frameHeight="84" />
+<SubTexture name="UnownI Act0002" x="502" y="252" width="61" height="83" frameX="-2" frameY="0" frameWidth="69" frameHeight="84" />
+<SubTexture name="UnownI Act0003" x="566" y="320" width="61" height="80" frameX="-2" frameY="-2" frameWidth="69" frameHeight="84" />
+<SubTexture name="UnownI Act0004" x="566" y="320" width="61" height="80" frameX="-2" frameY="-2" frameWidth="69" frameHeight="84" />
+<SubTexture name="UnownI Act0005" x="566" y="320" width="61" height="80" frameX="-2" frameY="-2" frameWidth="69" frameHeight="84" />
+<SubTexture name="UnownI Act0006" x="566" y="400" width="61" height="80" frameX="-2" frameY="-2" frameWidth="69" frameHeight="84" />
+<SubTexture name="UnownI Act0007" x="566" y="400" width="61" height="80" frameX="-2" frameY="-2" frameWidth="69" frameHeight="84" />
+<SubTexture name="UnownI0000" x="210" y="534" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="81" />
+<SubTexture name="UnownI0001" x="210" y="534" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="81" />
+<SubTexture name="UnownI0002" x="210" y="534" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="81" />
+<SubTexture name="UnownI0003" x="210" y="534" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="81" />
+<SubTexture name="UnownI0004" x="210" y="534" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="81" />
+<SubTexture name="UnownI0005" x="210" y="534" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="81" />
+<SubTexture name="UnownI0006" x="210" y="534" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="81" />
+<SubTexture name="UnownI0007" x="210" y="534" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="81" />
+<SubTexture name="UnownI0008" x="210" y="534" width="61" height="80" frameX="-2" frameY="0" frameWidth="69" frameHeight="81" />
+<SubTexture name="UnownJ Act0000" x="783" y="702" width="61" height="66" frameX="-2" frameY="-5" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ Act0001" x="243" y="90" width="61" height="90" frameX="-2" frameY="-6" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ Act0002" x="243" y="90" width="61" height="90" frameX="-2" frameY="-6" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ Act0003" x="317" y="88" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ Act0004" x="317" y="88" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ Act0005" x="317" y="88" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ Act0006" x="317" y="175" width="61" height="87" frameX="-2" frameY="-4" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ Act0007" x="317" y="175" width="61" height="87" frameX="-2" frameY="-4" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ0000" x="317" y="88" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ0001" x="317" y="88" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ0002" x="317" y="88" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ0003" x="317" y="88" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ0004" x="317" y="88" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ0005" x="317" y="88" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ0006" x="288" y="279" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ0007" x="288" y="279" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownJ0008" x="288" y="279" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="97" />
+<SubTexture name="UnownK Act0000" x="260" y="768" width="61" height="63" frameX="-3" frameY="-6" frameWidth="73" frameHeight="81" />
+<SubTexture name="UnownK Act0001" x="627" y="471" width="69" height="78" frameX="-3" frameY="-2" frameWidth="73" frameHeight="81" />
+<SubTexture name="UnownK Act0002" x="627" y="471" width="69" height="78" frameX="-3" frameY="-2" frameWidth="73" frameHeight="81" />
+<SubTexture name="UnownK Act0003" x="390" y="614" width="68" height="77" frameX="-2" frameY="0" frameWidth="73" frameHeight="81" />
+<SubTexture name="UnownK Act0004" x="390" y="614" width="68" height="77" frameX="-2" frameY="0" frameWidth="73" frameHeight="81" />
+<SubTexture name="UnownK Act0005" x="390" y="614" width="68" height="77" frameX="-2" frameY="0" frameWidth="73" frameHeight="81" />
+<SubTexture name="UnownK Act0006" x="0" y="614" width="69" height="78" frameX="-2" frameY="0" frameWidth="73" frameHeight="81" />
+<SubTexture name="UnownK Act0007" x="0" y="614" width="69" height="78" frameX="-2" frameY="0" frameWidth="73" frameHeight="81" />
+<SubTexture name="UnownK0000" x="458" y="614" width="69" height="77" frameX="-2" frameY="0" frameWidth="72" frameHeight="78" />
+<SubTexture name="UnownK0001" x="458" y="614" width="69" height="77" frameX="-2" frameY="0" frameWidth="72" frameHeight="78" />
+<SubTexture name="UnownK0002" x="458" y="614" width="69" height="77" frameX="-2" frameY="0" frameWidth="72" frameHeight="78" />
+<SubTexture name="UnownK0003" x="458" y="614" width="69" height="77" frameX="-2" frameY="0" frameWidth="72" frameHeight="78" />
+<SubTexture name="UnownK0004" x="458" y="614" width="69" height="77" frameX="-2" frameY="0" frameWidth="72" frameHeight="78" />
+<SubTexture name="UnownK0005" x="458" y="614" width="69" height="77" frameX="-2" frameY="0" frameWidth="72" frameHeight="78" />
+<SubTexture name="UnownK0006" x="458" y="614" width="69" height="77" frameX="-2" frameY="0" frameWidth="72" frameHeight="78" />
+<SubTexture name="UnownK0007" x="458" y="614" width="69" height="77" frameX="-2" frameY="0" frameWidth="72" frameHeight="78" />
+<SubTexture name="UnownK0008" x="458" y="614" width="69" height="77" frameX="-2" frameY="0" frameWidth="72" frameHeight="78" />
+<SubTexture name="UnownL Act0000" x="321" y="768" width="61" height="63" frameX="-2" frameY="-6" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL Act0001" x="380" y="0" width="61" height="87" frameX="-2" frameY="-6" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL Act0002" x="380" y="0" width="61" height="87" frameX="-2" frameY="-6" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL Act0003" x="314" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL Act0004" x="314" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL Act0005" x="314" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL Act0006" x="128" y="366" width="61" height="85" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL Act0007" x="128" y="366" width="61" height="85" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL0000" x="314" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL0001" x="314" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL0002" x="314" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL0003" x="314" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL0004" x="314" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL0005" x="314" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL0006" x="375" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL0007" x="375" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownL0008" x="375" y="366" width="61" height="84" frameX="-2" frameY="-3" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownM Act0000" x="859" y="124" width="61" height="62" frameX="-14" frameY="-15" frameWidth="90" frameHeight="85" />
+<SubTexture name="UnownM Act0001" x="527" y="614" width="89" height="77" frameX="0" frameY="0" frameWidth="90" frameHeight="85" />
+<SubTexture name="UnownM Act0002" x="527" y="614" width="89" height="77" frameX="0" frameY="0" frameWidth="90" frameHeight="85" />
+<SubTexture name="UnownM Act0003" x="69" y="614" width="86" height="78" frameX="-1" frameY="-1" frameWidth="90" frameHeight="85" />
+<SubTexture name="UnownM Act0004" x="69" y="614" width="86" height="78" frameX="-1" frameY="-1" frameWidth="90" frameHeight="85" />
+<SubTexture name="UnownM Act0005" x="69" y="614" width="86" height="78" frameX="-1" frameY="-1" frameWidth="90" frameHeight="85" />
+<SubTexture name="UnownM Act0006" x="69" y="614" width="86" height="78" frameX="-1" frameY="-1" frameWidth="90" frameHeight="85" />
+<SubTexture name="UnownM Act0007" x="69" y="614" width="86" height="78" frameX="-1" frameY="-1" frameWidth="90" frameHeight="85" />
+<SubTexture name="UnownM0000" x="616" y="614" width="85" height="77" frameX="0" frameY="0" frameWidth="86" frameHeight="82" />
+<SubTexture name="UnownM0001" x="616" y="614" width="85" height="77" frameX="0" frameY="0" frameWidth="86" frameHeight="82" />
+<SubTexture name="UnownM0002" x="616" y="614" width="85" height="77" frameX="0" frameY="0" frameWidth="86" frameHeight="82" />
+<SubTexture name="UnownM0003" x="616" y="614" width="85" height="77" frameX="0" frameY="0" frameWidth="86" frameHeight="82" />
+<SubTexture name="UnownM0004" x="616" y="614" width="85" height="77" frameX="0" frameY="0" frameWidth="86" frameHeight="82" />
+<SubTexture name="UnownM0005" x="616" y="614" width="85" height="77" frameX="0" frameY="0" frameWidth="86" frameHeight="82" />
+<SubTexture name="UnownM0006" x="616" y="614" width="85" height="77" frameX="0" frameY="0" frameWidth="86" frameHeight="82" />
+<SubTexture name="UnownM0007" x="616" y="614" width="85" height="77" frameX="0" frameY="0" frameWidth="86" frameHeight="82" />
+<SubTexture name="UnownM0008" x="616" y="614" width="85" height="77" frameX="0" frameY="0" frameWidth="86" frameHeight="82" />
+<SubTexture name="UnownN Act0000" x="382" y="768" width="59" height="63" frameX="-4" frameY="-9" frameWidth="70" frameHeight="89" />
+<SubTexture name="UnownN Act0001" x="317" y="0" width="63" height="88" frameX="-2" frameY="0" frameWidth="70" frameHeight="89" />
+<SubTexture name="UnownN Act0002" x="317" y="0" width="63" height="88" frameX="-2" frameY="0" frameWidth="70" frameHeight="89" />
+<SubTexture name="UnownN Act0003" x="705" y="453" width="68" height="75" frameX="0" frameY="-6" frameWidth="70" frameHeight="89" />
+<SubTexture name="UnownN Act0004" x="705" y="453" width="68" height="75" frameX="0" frameY="-6" frameWidth="70" frameHeight="89" />
+<SubTexture name="UnownN Act0005" x="705" y="453" width="68" height="75" frameX="0" frameY="-6" frameWidth="70" frameHeight="89" />
+<SubTexture name="UnownN Act0006" x="705" y="76" width="67" height="76" frameX="0" frameY="-5" frameWidth="70" frameHeight="89" />
+<SubTexture name="UnownN Act0007" x="705" y="76" width="67" height="76" frameX="0" frameY="-5" frameWidth="70" frameHeight="89" />
+<SubTexture name="UnownN0000" x="705" y="152" width="67" height="76" frameX="0" frameY="0" frameWidth="69" frameHeight="77" />
+<SubTexture name="UnownN0001" x="705" y="152" width="67" height="76" frameX="0" frameY="0" frameWidth="69" frameHeight="77" />
+<SubTexture name="UnownN0002" x="705" y="152" width="67" height="76" frameX="0" frameY="0" frameWidth="69" frameHeight="77" />
+<SubTexture name="UnownN0003" x="705" y="152" width="67" height="76" frameX="0" frameY="0" frameWidth="69" frameHeight="77" />
+<SubTexture name="UnownN0004" x="705" y="152" width="67" height="76" frameX="0" frameY="0" frameWidth="69" frameHeight="77" />
+<SubTexture name="UnownN0005" x="705" y="152" width="67" height="76" frameX="0" frameY="0" frameWidth="69" frameHeight="77" />
+<SubTexture name="UnownN0006" x="705" y="152" width="67" height="76" frameX="0" frameY="0" frameWidth="69" frameHeight="77" />
+<SubTexture name="UnownN0007" x="705" y="152" width="67" height="76" frameX="0" frameY="0" frameWidth="69" frameHeight="77" />
+<SubTexture name="UnownN0008" x="705" y="152" width="67" height="76" frameX="0" frameY="0" frameWidth="69" frameHeight="77" />
+<SubTexture name="UnownO Act0000" x="859" y="186" width="60" height="62" frameX="-5" frameY="-4" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO Act0001" x="547" y="692" width="71" height="72" frameX="0" frameY="-2" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO Act0002" x="547" y="692" width="71" height="72" frameX="0" frameY="-2" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO Act0003" x="783" y="216" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO Act0004" x="783" y="216" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO Act0005" x="783" y="216" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO Act0006" x="783" y="287" width="72" height="71" frameX="0" frameY="-1" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO Act0007" x="783" y="287" width="72" height="71" frameX="0" frameY="-1" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO0000" x="783" y="216" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO0001" x="783" y="216" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO0002" x="783" y="216" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO0003" x="783" y="216" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO0004" x="783" y="216" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO0005" x="783" y="216" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO0006" x="783" y="358" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO0007" x="783" y="358" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownO0008" x="783" y="358" width="72" height="71" frameX="0" frameY="0" frameWidth="73" frameHeight="75" />
+<SubTexture name="UnownP Act0000" x="859" y="248" width="61" height="62" frameX="-2" frameY="-5" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP Act0001" x="122" y="96" width="61" height="93" frameX="-2" frameY="-6" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP Act0002" x="122" y="96" width="61" height="93" frameX="-2" frameY="-6" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP Act0003" x="380" y="261" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP Act0004" x="380" y="261" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP Act0005" x="380" y="261" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP Act0006" x="380" y="87" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP Act0007" x="380" y="87" width="61" height="87" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP0000" x="380" y="261" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP0001" x="380" y="261" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP0002" x="380" y="261" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP0003" x="380" y="261" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP0004" x="380" y="261" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP0005" x="380" y="261" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP0006" x="441" y="0" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP0007" x="441" y="0" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownP0008" x="441" y="0" width="61" height="86" frameX="-2" frameY="-3" frameWidth="68" frameHeight="100" />
+<SubTexture name="UnownQ Act0000" x="859" y="310" width="61" height="62" frameX="-5" frameY="-6" frameWidth="85" frameHeight="84" />
+<SubTexture name="UnownQ Act0001" x="271" y="534" width="82" height="80" frameX="-2" frameY="-3" frameWidth="85" frameHeight="84" />
+<SubTexture name="UnownQ Act0002" x="271" y="534" width="82" height="80" frameX="-2" frameY="-3" frameWidth="85" frameHeight="84" />
+<SubTexture name="UnownQ Act0003" x="155" y="614" width="78" height="78" frameX="-4" frameY="-5" frameWidth="85" frameHeight="84" />
+<SubTexture name="UnownQ Act0004" x="155" y="614" width="78" height="78" frameX="-4" frameY="-5" frameWidth="85" frameHeight="84" />
+<SubTexture name="UnownQ Act0005" x="155" y="614" width="78" height="78" frameX="-4" frameY="-5" frameWidth="85" frameHeight="84" />
+<SubTexture name="UnownQ Act0006" x="233" y="614" width="78" height="78" frameX="-4" frameY="-4" frameWidth="85" frameHeight="84" />
+<SubTexture name="UnownQ Act0007" x="233" y="614" width="78" height="78" frameX="-4" frameY="-4" frameWidth="85" frameHeight="84" />
+<SubTexture name="UnownQ0000" x="627" y="0" width="78" height="79" frameX="-2" frameY="-2" frameWidth="81" frameHeight="82" />
+<SubTexture name="UnownQ0001" x="627" y="0" width="78" height="79" frameX="-2" frameY="-2" frameWidth="81" frameHeight="82" />
+<SubTexture name="UnownQ0002" x="627" y="0" width="78" height="79" frameX="-2" frameY="-2" frameWidth="81" frameHeight="82" />
+<SubTexture name="UnownQ0003" x="627" y="0" width="78" height="79" frameX="-2" frameY="-2" frameWidth="81" frameHeight="82" />
+<SubTexture name="UnownQ0004" x="627" y="0" width="78" height="79" frameX="-2" frameY="-2" frameWidth="81" frameHeight="82" />
+<SubTexture name="UnownQ0005" x="627" y="0" width="78" height="79" frameX="-2" frameY="-2" frameWidth="81" frameHeight="82" />
+<SubTexture name="UnownQ0006" x="627" y="0" width="78" height="79" frameX="-2" frameY="-2" frameWidth="81" frameHeight="82" />
+<SubTexture name="UnownQ0007" x="627" y="0" width="78" height="79" frameX="-2" frameY="-2" frameWidth="81" frameHeight="82" />
+<SubTexture name="UnownQ0008" x="627" y="0" width="78" height="79" frameX="-2" frameY="-2" frameWidth="81" frameHeight="82" />
+<SubTexture name="UnownR Act0000" x="859" y="372" width="61" height="62" frameX="-3" frameY="-5" frameWidth="70" frameHeight="102" />
+<SubTexture name="UnownR Act0001" x="61" y="0" width="60" height="95" frameX="-4" frameY="-6" frameWidth="70" frameHeight="102" />
+<SubTexture name="UnownR Act0002" x="61" y="0" width="60" height="95" frameX="-4" frameY="-6" frameWidth="70" frameHeight="102" />
+<SubTexture name="UnownR Act0003" x="61" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="70" frameHeight="102" />
+<SubTexture name="UnownR Act0004" x="61" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="70" frameHeight="102" />
+<SubTexture name="UnownR Act0005" x="122" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="70" frameHeight="102" />
+<SubTexture name="UnownR Act0006" x="0" y="189" width="61" height="90" frameX="-2" frameY="-3" frameWidth="70" frameHeight="102" />
+<SubTexture name="UnownR Act0007" x="0" y="189" width="61" height="90" frameX="-2" frameY="-3" frameWidth="70" frameHeight="102" />
+<SubTexture name="UnownR0000" x="183" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="69" frameHeight="93" />
+<SubTexture name="UnownR0001" x="183" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="69" frameHeight="93" />
+<SubTexture name="UnownR0002" x="183" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="69" frameHeight="93" />
+<SubTexture name="UnownR0003" x="183" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="69" frameHeight="93" />
+<SubTexture name="UnownR0004" x="183" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="69" frameHeight="93" />
+<SubTexture name="UnownR0005" x="183" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="69" frameHeight="93" />
+<SubTexture name="UnownR0006" x="183" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="69" frameHeight="93" />
+<SubTexture name="UnownR0007" x="183" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="69" frameHeight="93" />
+<SubTexture name="UnownR0008" x="183" y="189" width="61" height="89" frameX="-2" frameY="-3" frameWidth="69" frameHeight="93" />
+<SubTexture name="UnownS Act0000" x="859" y="434" width="61" height="62" frameX="-2" frameY="-12" frameWidth="69" frameHeight="88" />
+<SubTexture name="UnownS Act0001" x="502" y="335" width="64" height="83" frameX="-2" frameY="0" frameWidth="69" frameHeight="88" />
+<SubTexture name="UnownS Act0002" x="502" y="335" width="64" height="83" frameX="-2" frameY="0" frameWidth="69" frameHeight="88" />
+<SubTexture name="UnownS Act0003" x="0" y="366" width="64" height="86" frameX="-2" frameY="0" frameWidth="69" frameHeight="88" />
+<SubTexture name="UnownS Act0004" x="0" y="366" width="64" height="86" frameX="-2" frameY="0" frameWidth="69" frameHeight="88" />
+<SubTexture name="UnownS Act0005" x="0" y="366" width="64" height="86" frameX="-2" frameY="0" frameWidth="69" frameHeight="88" />
+<SubTexture name="UnownS Act0006" x="0" y="366" width="64" height="86" frameX="-2" frameY="0" frameWidth="69" frameHeight="88" />
+<SubTexture name="UnownS Act0007" x="0" y="366" width="64" height="86" frameX="-2" frameY="0" frameWidth="69" frameHeight="88" />
+<SubTexture name="UnownS0000" x="189" y="366" width="64" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="86" />
+<SubTexture name="UnownS0001" x="189" y="366" width="64" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="86" />
+<SubTexture name="UnownS0002" x="189" y="366" width="64" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="86" />
+<SubTexture name="UnownS0003" x="189" y="366" width="64" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="86" />
+<SubTexture name="UnownS0004" x="189" y="366" width="64" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="86" />
+<SubTexture name="UnownS0005" x="189" y="366" width="64" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="86" />
+<SubTexture name="UnownS0006" x="189" y="366" width="64" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="86" />
+<SubTexture name="UnownS0007" x="189" y="366" width="64" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="86" />
+<SubTexture name="UnownS0008" x="189" y="366" width="64" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="86" />
+<SubTexture name="UnownT Act0000" x="859" y="496" width="61" height="62" frameX="-2" frameY="-22" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT Act0001" x="253" y="366" width="61" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT Act0002" x="253" y="366" width="61" height="85" frameX="-2" frameY="0" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT Act0003" x="353" y="534" width="61" height="80" frameX="-2" frameY="-2" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT Act0004" x="353" y="534" width="61" height="80" frameX="-2" frameY="-2" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT Act0005" x="353" y="534" width="61" height="80" frameX="-2" frameY="-2" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT Act0006" x="71" y="452" width="61" height="82" frameX="-2" frameY="-1" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT Act0007" x="71" y="452" width="61" height="82" frameX="-2" frameY="-1" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT0000" x="132" y="452" width="61" height="82" frameX="-2" frameY="0" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT0001" x="132" y="452" width="61" height="82" frameX="-2" frameY="0" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT0002" x="132" y="452" width="61" height="82" frameX="-2" frameY="0" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT0003" x="193" y="452" width="61" height="82" frameX="-2" frameY="0" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownT0004" x="193" y="452" width="61" height="82" frameX="-2" frameY="0" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownT0005" x="193" y="452" width="61" height="82" frameX="-2" frameY="0" frameWidth="69" frameHeight="87" />
+<SubTexture name="UnownT0006" x="132" y="452" width="61" height="82" frameX="-2" frameY="0" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT0007" x="132" y="452" width="61" height="82" frameX="-2" frameY="0" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownT0008" x="132" y="452" width="61" height="82" frameX="-2" frameY="0" frameWidth="69" frameHeight="90" />
+<SubTexture name="UnownU Act0000" x="624" y="768" width="61" height="63" frameX="-6" frameY="-5" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU Act0001" x="705" y="528" width="74" height="74" frameX="-1" frameY="-6" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU Act0002" x="705" y="528" width="74" height="74" frameX="-1" frameY="-6" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU Act0003" x="618" y="692" width="76" height="72" frameX="0" frameY="-3" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU Act0004" x="618" y="692" width="76" height="72" frameX="0" frameY="-3" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU Act0005" x="618" y="692" width="76" height="72" frameX="0" frameY="-3" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU Act0006" x="694" y="692" width="76" height="72" frameX="0" frameY="-4" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU Act0007" x="694" y="692" width="76" height="72" frameX="0" frameY="-4" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU0000" x="471" y="692" width="76" height="73" frameX="0" frameY="-2" frameWidth="77" frameHeight="76" />
+<SubTexture name="UnownU0001" x="471" y="692" width="76" height="73" frameX="0" frameY="-2" frameWidth="77" frameHeight="76" />
+<SubTexture name="UnownU0002" x="471" y="692" width="76" height="73" frameX="0" frameY="-2" frameWidth="77" frameHeight="76" />
+<SubTexture name="UnownU0003" x="618" y="692" width="76" height="72" frameX="0" frameY="-3" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU0004" x="618" y="692" width="76" height="72" frameX="0" frameY="-3" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU0005" x="618" y="692" width="76" height="72" frameX="0" frameY="-3" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU0006" x="783" y="0" width="76" height="72" frameX="0" frameY="-3" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU0007" x="783" y="0" width="76" height="72" frameX="0" frameY="-3" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownU0008" x="783" y="0" width="76" height="72" frameX="0" frameY="-3" frameWidth="77" frameHeight="81" />
+<SubTexture name="UnownV Act0000" x="859" y="682" width="61" height="61" frameX="-2" frameY="-26" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownV Act0001" x="64" y="366" width="64" height="86" frameX="-2" frameY="0" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownV Act0002" x="64" y="366" width="64" height="86" frameX="-2" frameY="0" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownV Act0003" x="436" y="366" width="64" height="84" frameX="-2" frameY="-4" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownV Act0004" x="436" y="366" width="64" height="84" frameX="-2" frameY="-4" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownV Act0005" x="436" y="366" width="64" height="84" frameX="-2" frameY="-4" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownV Act0006" x="436" y="366" width="64" height="84" frameX="-2" frameY="-4" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownV Act0007" x="436" y="366" width="64" height="84" frameX="-2" frameY="-4" frameWidth="69" frameHeight="94" />
+<SubTexture name="UnownV0000" x="502" y="0" width="64" height="84" frameX="-2" frameY="0" frameWidth="69" frameHeight="89" />
+<SubTexture name="UnownV0001" x="502" y="0" width="64" height="84" frameX="-2" frameY="0" frameWidth="69" frameHeight="89" />
+<SubTexture name="UnownV0002" x="502" y="0" width="64" height="84" frameX="-2" frameY="0" frameWidth="69" frameHeight="89" />
+<SubTexture name="UnownV0003" x="502" y="84" width="64" height="84" frameX="-2" frameY="0" frameWidth="69" frameHeight="89" />
+<SubTexture name="UnownV0004" x="502" y="84" width="64" height="84" frameX="-2" frameY="0" frameWidth="69" frameHeight="89" />
+<SubTexture name="UnownV0005" x="502" y="84" width="64" height="84" frameX="-2" frameY="0" frameWidth="69" frameHeight="89" />
+<SubTexture name="UnownV0006" x="502" y="168" width="64" height="84" frameX="-2" frameY="0" frameWidth="69" frameHeight="89" />
+<SubTexture name="UnownV0007" x="502" y="168" width="64" height="84" frameX="-2" frameY="0" frameWidth="69" frameHeight="89" />
+<SubTexture name="UnownV0008" x="502" y="168" width="64" height="84" frameX="-2" frameY="0" frameWidth="69" frameHeight="89" />
+<SubTexture name="UnownW Act0000" x="859" y="558" width="60" height="62" frameX="-8" frameY="-20" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW Act0001" x="437" y="452" width="76" height="81" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW Act0002" x="437" y="452" width="76" height="81" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW Act0003" x="627" y="79" width="77" height="79" frameX="0" frameY="-5" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW Act0004" x="627" y="79" width="77" height="79" frameX="0" frameY="-5" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW Act0005" x="627" y="79" width="77" height="79" frameX="0" frameY="-5" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW Act0006" x="627" y="79" width="77" height="79" frameX="0" frameY="-5" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW Act0007" x="627" y="79" width="77" height="79" frameX="0" frameY="-5" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW0000" x="627" y="158" width="77" height="79" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW0001" x="627" y="158" width="77" height="79" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW0002" x="627" y="158" width="77" height="79" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW0003" x="627" y="158" width="77" height="79" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW0004" x="627" y="158" width="77" height="79" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW0005" x="627" y="158" width="77" height="79" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW0006" x="627" y="158" width="77" height="79" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW0007" x="627" y="158" width="77" height="79" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownW0008" x="627" y="158" width="77" height="79" frameX="0" frameY="0" frameWidth="78" frameHeight="90" />
+<SubTexture name="UnownX Act0000" x="859" y="620" width="61" height="62" frameX="-8" frameY="-12" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX Act0001" x="237" y="692" width="81" height="74" frameX="0" frameY="0" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX Act0002" x="237" y="692" width="81" height="74" frameX="0" frameY="0" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX Act0003" x="783" y="498" width="76" height="68" frameX="-2" frameY="-5" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX Act0004" x="783" y="498" width="76" height="68" frameX="-2" frameY="-5" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX Act0005" x="783" y="498" width="76" height="68" frameX="-2" frameY="-5" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX Act0006" x="783" y="498" width="76" height="68" frameX="-2" frameY="-5" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX Act0007" x="783" y="498" width="76" height="68" frameX="-2" frameY="-5" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX0000" x="783" y="566" width="76" height="68" frameX="0" frameY="0" frameWidth="77" frameHeight="71" />
+<SubTexture name="UnownX0001" x="783" y="566" width="76" height="68" frameX="0" frameY="0" frameWidth="77" frameHeight="71" />
+<SubTexture name="UnownX0002" x="783" y="566" width="76" height="68" frameX="0" frameY="0" frameWidth="77" frameHeight="71" />
+<SubTexture name="UnownX0003" x="783" y="634" width="76" height="68" frameX="0" frameY="0" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX0004" x="783" y="634" width="76" height="68" frameX="0" frameY="0" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX0005" x="783" y="634" width="76" height="68" frameX="0" frameY="0" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX0006" x="783" y="634" width="76" height="68" frameX="0" frameY="0" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX0007" x="783" y="634" width="76" height="68" frameX="0" frameY="0" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownX0008" x="783" y="634" width="76" height="68" frameX="0" frameY="0" frameWidth="82" frameHeight="79" />
+<SubTexture name="UnownY Act0000" x="138" y="768" width="61" height="64" frameX="-2" frameY="-5" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY Act0001" x="244" y="189" width="61" height="89" frameX="-2" frameY="-6" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY Act0002" x="244" y="189" width="61" height="89" frameX="-2" frameY="-6" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY Act0003" x="441" y="86" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY Act0004" x="441" y="86" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY Act0005" x="441" y="86" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY Act0006" x="380" y="174" width="61" height="87" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY Act0007" x="380" y="174" width="61" height="87" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY0000" x="441" y="86" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY0001" x="441" y="86" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY0002" x="441" y="86" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY0003" x="441" y="86" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY0004" x="441" y="86" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY0005" x="441" y="86" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY0006" x="441" y="172" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY0007" x="441" y="172" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownY0008" x="441" y="172" width="61" height="86" frameX="-2" frameY="-3" frameWidth="69" frameHeight="96" />
+<SubTexture name="UnownZ Act0000" x="685" y="768" width="61" height="63" frameX="-6" frameY="-3" frameWidth="78" frameHeight="73" />
+<SubTexture name="UnownZ Act0001" x="0" y="768" width="77" height="69" frameX="0" frameY="-1" frameWidth="78" frameHeight="73" />
+<SubTexture name="UnownZ Act0002" x="0" y="768" width="77" height="69" frameX="0" frameY="-1" frameWidth="78" frameHeight="73" />
+<SubTexture name="UnownZ Act0003" x="783" y="72" width="68" height="72" frameX="-4" frameY="0" frameWidth="78" frameHeight="73" />
+<SubTexture name="UnownZ Act0004" x="783" y="72" width="68" height="72" frameX="-4" frameY="0" frameWidth="78" frameHeight="73" />
+<SubTexture name="UnownZ Act0005" x="783" y="72" width="68" height="72" frameX="-4" frameY="0" frameWidth="78" frameHeight="73" />
+<SubTexture name="UnownZ Act0006" x="783" y="144" width="70" height="72" frameX="-3" frameY="0" frameWidth="78" frameHeight="73" />
+<SubTexture name="UnownZ Act0007" x="783" y="144" width="70" height="72" frameX="-3" frameY="0" frameWidth="78" frameHeight="73" />
+<SubTexture name="UnownZ0000" x="705" y="602" width="67" height="74" frameX="-1" frameY="0" frameWidth="70" frameHeight="75" />
+<SubTexture name="UnownZ0001" x="705" y="602" width="67" height="74" frameX="-1" frameY="0" frameWidth="70" frameHeight="75" />
+<SubTexture name="UnownZ0002" x="705" y="602" width="67" height="74" frameX="-1" frameY="0" frameWidth="70" frameHeight="75" />
+<SubTexture name="UnownZ0003" x="705" y="602" width="67" height="74" frameX="-1" frameY="0" frameWidth="70" frameHeight="75" />
+<SubTexture name="UnownZ0004" x="705" y="602" width="67" height="74" frameX="-1" frameY="0" frameWidth="70" frameHeight="75" />
+<SubTexture name="UnownZ0005" x="705" y="602" width="67" height="74" frameX="-1" frameY="0" frameWidth="70" frameHeight="75" />
+<SubTexture name="UnownZ0006" x="705" y="602" width="67" height="74" frameX="-1" frameY="0" frameWidth="70" frameHeight="75" />
+<SubTexture name="UnownZ0007" x="705" y="602" width="67" height="74" frameX="-1" frameY="0" frameWidth="70" frameHeight="75" />
+<SubTexture name="UnownZ0008" x="705" y="602" width="67" height="74" frameX="-1" frameY="0" frameWidth="70" frameHeight="75" />
+</TextureAtlas>

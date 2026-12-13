@@ -1,0 +1,190 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				51,
+				20
+			],
+			"anim": "idle-hipnosis",
+			"fps": 24,
+			"name": "idle-hipnosis",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				58,
+				32
+			],
+			"anim": "singUP-hipnosis",
+			"fps": 24,
+			"name": "up-hipnosis",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				83,
+				17
+			],
+			"anim": "singRIGHT-hipnosis",
+			"fps": 24,
+			"name": "right-hipnosis",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				41,
+				20
+			],
+			"anim": "singLEFT-hipnosis",
+			"fps": 24,
+			"name": "left-hipnosis",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				47,
+				42
+			],
+			"anim": "singDOWN-hipnosis",
+			"fps": 24,
+			"name": "down-hipnosis",
+			"indices": []
+		},
+		{
+			"offsets": [
+				50,
+				41
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up0"
+		},
+		{
+			"offsets": [
+				51,
+				42
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right0"
+		},
+		{
+			"offsets": [
+				47,
+				42
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left0"
+		},
+		{
+			"offsets": [
+				46,
+				41
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down0"
+		},
+		{
+			"offsets": [
+				85,
+				29
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "right miss"
+		},
+		{
+			"offsets": [
+				31,
+				23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "left miss"
+		},
+		{
+			"offsets": [
+				37,
+				32
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "down miss"
+		},
+		{
+			"offsets": [
+				80,
+				19
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "up miss"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				49,
+				40
+			],
+			"anim": "idle",
+			"fps": 18,
+			"name": "idle0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				44,
+				39
+			],
+			"anim": "looking",
+			"fps": 24,
+			"name": "looking",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/GF_SL",
+	"position": [
+		20,
+		260
+	],
+	"healthicon": "gf",
+	"flip_x": true,
+	"healthbar_colors": [
+		91,
+		30,
+		21
+	],
+	"camera_position": [
+		920,
+		-300
+	],
+	"sing_duration": 6.1,
+	"scale": 3.2,
+	"_editor_isPlayer": true
+}

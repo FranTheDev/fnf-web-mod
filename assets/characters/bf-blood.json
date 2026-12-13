@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				-5,
+				0
+			],
+			"anim": "idle",
+			"fps": 36,
+			"name": "bloodf idle",
+			"indices": [
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				5,
+				-15
+			],
+			"anim": "singLEFT",
+			"fps": 36,
+			"name": "bloodf left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				17,
+				-15
+			],
+			"anim": "singDOWN",
+			"fps": 36,
+			"name": "bloodf down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-6,
+				65
+			],
+			"anim": "singUP",
+			"fps": 36,
+			"name": "bloodf up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				6
+			],
+			"anim": "singRIGHT",
+			"fps": 36,
+			"name": "bloodf right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/monochrome/bloodf",
+	"position": [
+		-20,
+		0
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 2
+}

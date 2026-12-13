@@ -1,0 +1,91 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				58,
+				-65
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left0"
+		},
+		{
+			"offsets": [
+				48,
+				-63
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up0"
+		},
+		{
+			"offsets": [
+				46,
+				-59
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right0"
+		},
+		{
+			"offsets": [
+				36,
+				-60
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down0"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				40,
+				-54
+			],
+			"anim": "hello",
+			"fps": 24,
+			"name": "Hello",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				49,
+				-64
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle0",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/hypno_world",
+	"position": [
+		460,
+		360
+	],
+	"healthicon": "hypno",
+	"flip_x": false,
+	"healthbar_colors": [
+		184,
+		147,
+		40
+	],
+	"camera_position": [
+		-210,
+		-280
+	],
+	"sing_duration": 6.1,
+	"scale": 3.6,
+	"_editor_isPlayer": false
+}

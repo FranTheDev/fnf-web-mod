@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="pendulumFix.png">
+<SubTexture name="pendulumFix idle0000" x="0" y="0" width="113" height="306" frameX="-584" frameY="-359" frameWidth="1280" frameHeight="720" />
+</TextureAtlas>

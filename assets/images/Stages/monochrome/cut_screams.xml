@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="cut_screams.png">
+<SubTexture name="1f0000" x="0" y="0" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270" />
+<SubTexture name="2f0000" x="480" y="0" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270" />
+<SubTexture name="3f0000" x="0" y="270" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270" />
+<SubTexture name="4f0000" x="480" y="270" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270" />
+<SubTexture name="5f0000" x="0" y="540" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270" />
+<SubTexture name="7f0000" x="480" y="540" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270" />
+<SubTexture name="8f0000" x="960" y="0" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270" />
+<SubTexture name="1nm0000" x="960" y="270" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270" />
+<SubTexture name="2nm0000" x="960" y="540" width="480" height="270" frameX="0" frameY="0" frameWidth="480" frameHeight="270" />
+</TextureAtlas>

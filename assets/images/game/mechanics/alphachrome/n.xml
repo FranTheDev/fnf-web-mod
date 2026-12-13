@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="n.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="n noPress00000000" x="0" y="0" width="126" height="124" frameX="-756" frameY="-124" frameWidth="882" frameHeight="496"/>
+	<SubTexture name="n Press00000000" x="126" y="0" width="126" height="115" frameX="-756" frameY="-133" frameWidth="882" frameHeight="496"/>
+</TextureAtlas>

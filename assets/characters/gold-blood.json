@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				-5,
+				0
+			],
+			"anim": "idle",
+			"fps": 36,
+			"name": "gloold idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-23,
+				-4
+			],
+			"anim": "singLEFT",
+			"fps": 36,
+			"name": "gloold left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				-42
+			],
+			"anim": "singDOWN",
+			"fps": 36,
+			"name": "gloold down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-46,
+				34
+			],
+			"anim": "singUP",
+			"fps": 36,
+			"name": "gloold up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-36,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 36,
+			"name": "gloold right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/monochrome/gloold",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "gold",
+	"flip_x": false,
+	"healthbar_colors": [
+		243,
+		241,
+		234
+	],
+	"camera_position": [
+		100,
+		-100
+	],
+	"sing_duration": 4,
+	"scale": 2
+}
