@@ -10,7 +10,7 @@ This is a web port of the "Fnf: lullaby" mod for Friday Night Funkin' Psych Engi
 - Custom stages: Alley and Monochrome
 
 ## Play Online
-[Play on GitHub Pages](https://shadow.github.io/fnf-web-mod/) (replace with your GitHub username)
+[Play on GitHub Pages](https://franthedev.github.io) (replace with your GitHub username)
 
 ## Local Development
 
